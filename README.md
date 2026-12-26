@@ -3,6 +3,8 @@
 # Instructions
 As you continue through this course, you may use this template to record your findings after completing an activity or to take notes on what you've learned about a specific tool or concept. You can also use this chart as a way to practice applying the NIST framework to different situations you encounter.
 
+|   |   |
+| --- | --- |
 | Summary | The organization experienced a DoS attack which affected the internal network for 2 hours, meaning users were unable to access business critical resources due to an ICMP packet flood attack which stopped all servers. |
 | Identify | The security team |
 | Protect | The security team initially responded to the incident by blocking all incoming ICMP packets to protect the network from further attack and allow time for the network to return to normal operating parameters. They also stopped all non-critical network services by taking them offline and restored critical network services to allow business critical work to resume. |
